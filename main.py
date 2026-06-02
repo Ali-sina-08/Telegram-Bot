@@ -66,17 +66,13 @@ def handle_response(text: str) -> str:
     if 'how are you' in processed:
         return 'I am doing well, thank you! How about you?'
     
-    if 'mohammad full name' in processed:
-        return 'Mohammad ali bahadori'
-    
     if 'was arbeitest du' in processed:
-        return 'Metallarbeiter'
+        return 'ich bin ein schüler'
     
-    if 'wie viele kinder hast du' in processed:
-        return '4 Kinder'
-    
+    if 'wie alt bist du' in processed:
+        return '18 jahre alt'    
     if 'wo wohnst du' in processed:
-        return 'In münchen'
+        return 'In hamburg'
     
     return 'I am sorry, I do not understand that. Can you please rephrase?'
 
